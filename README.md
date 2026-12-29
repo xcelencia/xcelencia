@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel
 
-I make music as **LA EQUIS**, and I build software for artists. These are the projects I'm working on now. Every one of them is live.
+I make music and I build software for artists. These are the projects I'm working on now. Every one of them is live.
 
 <table>
   <tr>
@@ -28,5 +28,3 @@ I make music as **LA EQUIS**, and I build software for artists. These are the pr
     </td>
   </tr>
 </table>
-
-The code for these projects is private. The links above are the best way to see the work.
