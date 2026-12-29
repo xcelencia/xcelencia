@@ -7,7 +7,7 @@ I make music as **LA EQUIS**, and I build software for artists. These are the pr
     <td width="50%" valign="top">
       <a href="https://sinergiaos.com"><img src="images/sinergia.jpg" alt="SINERGIA: a creative studio for artists and their teams"></a>
       <h3><a href="https://sinergiaos.com">SINERGIA OS</a></h3>
-      <p>A creative studio for artists and their teams. One place to manage music, releases, fans and career.</p>
+      <p>One place for artists and their teams to manage music, releases, fans and careers.</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://flostate.app"><img src="images/flostate.jpg" alt="Flostate: one instrument, endless possibilities"></a>
@@ -24,7 +24,7 @@ I make music as **LA EQUIS**, and I build software for artists. These are the pr
     <td width="50%" valign="top">
       <a href="https://openmusic.dev"><img src="images/openmusic.jpg" alt="openmusic: an open index of artist-made music software"></a>
       <h3><a href="https://openmusic.dev">openmusic</a></h3>
-      <p>An open index of music software made by artists.</p>
+      <p>Instruments, web worlds, audio models, stem tools and archives, all made by artists.</p>
     </td>
   </tr>
 </table>
